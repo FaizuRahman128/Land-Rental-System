@@ -1,1 +1,1 @@
-# Land-Rental-System
+Developed a Land Rental System in Python to automate property listings and tenant management, with features including adding, updating, and searching rental properties, calculating rent payments, and storing data using file handling. Applied OOP principles to structure the application and designed the interface while implementing core functionalities to ensure smooth and efficient rental operations<img width="468" height="77" alt="image" src="https://github.com/user-attachments/assets/9ccf5f13-52a3-4ed4-8709-cefcae907bf0" />
